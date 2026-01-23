@@ -1,0 +1,22 @@
+export const environment = {
+  production: false,
+  environment: 'development',
+  vaultEnabled: true,
+  
+  // Backend API endpoints
+  apiUrl: 'http://localhost:3000/api',
+  
+  // Vault configuration (for development only)
+  vault: {
+    address: 'http://localhost:8200',
+    // Never include token in production!
+  },
+
+
+
+  // Feature flags
+  features: {
+    enableLogging: true,
+    enableDebug: true
+  }
+};
